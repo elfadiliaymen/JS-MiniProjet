@@ -15,19 +15,19 @@ while (calc === "on") {
 
   function Addition(a, b) {
     let s = a + b;
-    historique.push("Addition de :" + a + " et " + b + "  est  : " + s);
+    historique.push(a + " + " + b + " = " + s);
     return s;
   }
 
   function Soustraction(a, b) {
     let m = a - b;
-    historique.push("Soustraction de : " + a + "et  " + b + "est  :" + m);
+    historique.push(a + " - " + b + " = " + m);
     return m;
   }
 
   function Multiplication(a, b) {
     let p = a * b;
-    historique.push("le produit de  :" + a + "et" + b + "est  :" + p);
+    historique.push(a + " x " + b + " = " + p);
     return p;
   }
 
@@ -36,20 +36,20 @@ while (calc === "on") {
       console.log("ne divser pas par Zero");
     }
     let di = a / b;
-    historique.push(a + "diviser par  :  " + b + "est  :" + di);
+    historique.push(a + " / " + b + " = " + di);
 
     return di;
   }
 
   function Puissance(a, b) {
     let pu = a ** b;
-    historique.push("la Puissance  :" + a + "et" + b + "est :" + pu);
+    historique.push(a + " ^ " + b + " = " + pu);
     return pu;
   }
 
   function Racinecarrée(a) {
     let r = Math.sqrt(a);
-    historique.push("le racine carres de  : " + a + "est :" + r);
+    historique.push(a + " sqrt " + b + " = " + r);
     return r;
   }
 
@@ -57,7 +57,7 @@ while (calc === "on") {
     let f;
     if (a == 0) {
       f = 1;
-      historique.push("le factoriel de   :" + a + "est :" + f);
+      historique.push(a + "! = " + f);
       return f;
     } else if (a < 0) {
       return "entrez un nombre positif !!!";
@@ -66,7 +66,7 @@ while (calc === "on") {
     for (let i = 1; i <= a; i++) {
       p = p * i;
     }
-    historique.push("le factoriel de   : " + a + "est : " + p);
+    historique.push(a + "! = " + p);
     return p;
   }
 
@@ -102,9 +102,7 @@ while (calc === "on") {
     }
   }
   function affichHisto(historique) {
-    for (let i = 0; i < historique.length; i++) {
-      console.log(historique[i]);
-    }
+    console.log(historique);
   }
   operations(a, b, op);
   affichHisto(historique);
