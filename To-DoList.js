@@ -39,6 +39,9 @@ function rechercher() {
           taches[i].isDone == true ? "Terminée" : "En attente"
         }`
       );
+      return;
+    } else {
+      console.log("la tache pas trouver");
     }
   }
 }
